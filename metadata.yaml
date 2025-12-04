@@ -1,0 +1,5 @@
+name: friend-oracles # 这是你的插件的唯一识别名。
+desc: 基于 AstrBot 插件模板的皊猫猫亲友语录获取插件。 # 插件简短描述
+version: v0.0.2 # 插件版本号。格式：v1.1.1 或者 v1.1
+author: Gyling # 作者
+repo: https://github.com/GylingP/astrbot_plugin_friend_oracles # 插件的仓库地址

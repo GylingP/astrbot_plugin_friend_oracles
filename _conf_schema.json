@@ -1,0 +1,12 @@
+{
+  "nsfw_group_list": {
+    "type": "list",
+    "description": "里群白名单",
+    "items": {
+      "type": "string",
+      "description": "群号"
+    },
+    "default": [
+    ]
+  }
+}
